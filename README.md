@@ -105,4 +105,4 @@ Aditya University
 
 ---
 
-*Built to make placement preparation resources accessible to everyone.*
+*Built to make placement preparation accesible easily (for personal usage! :D *
