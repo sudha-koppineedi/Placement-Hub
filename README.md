@@ -1,4 +1,3 @@
-# Placement-Hub
 
 # Placement Hub
 
@@ -98,7 +97,7 @@ It is intended to remain useful for future students and upcoming placement batch
 
 ## Author
 
-**Sudha Rani**
+**Sudha Rani Koppineedi**
 
 B.Tech – Computer Science and Engineering
 
